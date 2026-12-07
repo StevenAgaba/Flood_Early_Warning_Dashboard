@@ -1,0 +1,6 @@
+Date,Rainfall,RiverLevel,RiskScore,RiskLevel,Alert
+2026-10-01,120,4,112.0,Moderate,Prepare response teams and monitor flood indicators closely.
+2026-10-02,160,6,156.0,High,Activate preparedness measures and notify local authorities.
+2026-10-03,220,8,212.0,Extreme,Issue emergency warnings and prepare for evacuation.
+2026-10-04,90,3,84.0,Moderate,Prepare response teams and monitor flood indicators closely.
+2026-10-05,250,9,240.0,Extreme,Issue emergency warnings and prepare for evacuation.
