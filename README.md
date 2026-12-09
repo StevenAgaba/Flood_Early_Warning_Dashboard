@@ -1,12 +1,11 @@
 # 🌊 Flood Early Warning and Anticipatory Action Dashboard
 
-**Agaba Steven**  
-**Reg No: S26M19/002**
+### Agaba Steven
+**Reg No: S26M19/002.**
 **Access No: B38624**
 MSc Data Science and Analytics  
 Uganda Christian University  
 CSC8101 – Object-Oriented Programming with Python Exam
-```
 
 ## Project Overview
 
